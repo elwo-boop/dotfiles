@@ -1,0 +1,10 @@
+# ignore everything
+*
+
+# allow these files
+!.gitignore
+!README.md
+!nvim/
+!nvim/**
+!github-copilot/
+!neofetch
