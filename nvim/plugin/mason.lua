@@ -1,7 +1,13 @@
-vim.pack.add({ 'https://github.com/mason-org/mason.nvim' })
+vim.pack.add({
+    'https://github.com/mason-org/mason.nvim',
+    'https://github.com/mason-org/mason-lspconfig.nvim',
+    'https://github.com/neovim/nvim-lspconfig',
+})
 
 require('mason').setup({
 	ui = {
 		border = 'single',
 	},
 })
+
+require('mason-lspconfig').setup({})

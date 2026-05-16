@@ -1,6 +1,5 @@
--- enable LSPs
-vim.lsp.enable({
-    'copilot',
-    'lua_ls',
-    'pyright',
+-- diagnostic config
+vim.diagnostic.config({
+    virtual_text = false,
+    virtual_lines = { current_line = true },
 })
