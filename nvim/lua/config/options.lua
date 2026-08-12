@@ -1,5 +1,3 @@
-vim.cmd('colorscheme default')
-
 vim.opt.guicursor = ""
 
 vim.opt.nu = true
@@ -10,6 +8,7 @@ vim.opt.softtabstop = 4
 vim.opt.shiftwidth = 4
 vim.opt.expandtab = true
 
+vim.opt.autoindent = true
 vim.opt.smartindent = true
 
 vim.opt.wrap = false
@@ -18,6 +17,10 @@ vim.opt.swapfile = false
 vim.opt.backup = false
 vim.opt.undodir = os.getenv('HOME') .. '/.vim/undodir'
 vim.opt.undofile = true
+
+vim.opt.foldmethod = 'expr'
+vim.opt.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
+vim.opt.foldlevel = 99
 
 vim.opt.hlsearch = false
 vim.opt.incsearch = true
@@ -31,3 +34,9 @@ vim.opt.isfname:append('@-@')
 vim.opt.updatetime = 50
 
 vim.opt.colorcolumn = '80'
+
+vim.g.netrw_liststyle = 3
+vim.g.netrw_banner = 0
+vim.g.netrw_winsize = 25 -- left split width
+vim.g.netrw_browse_split = 0 -- open dirs in prev window
+vim.g.netrw_altfile = 1

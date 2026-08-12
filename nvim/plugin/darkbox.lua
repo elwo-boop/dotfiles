@@ -7,3 +7,4 @@ require('darkbox').setup({
 })
 
 vim.cmd.colorscheme('darkbox')
+vim.api.nvim_set_hl(0, 'normal', { bg = 'none' })
