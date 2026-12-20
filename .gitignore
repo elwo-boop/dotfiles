@@ -4,6 +4,7 @@
 # un-ignore these!
 !nvim/
 !hypr/
+!walls/
 !kitty/
 !bat/
 !waybar/
