@@ -1,0 +1,51 @@
+* {
+    all: unset;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    color: #ffffff;
+}
+
+window#waybar {
+    background-color: #000000;
+}
+
+tooltip {
+    background-color: #000000;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    padding: 6px 10px;
+}
+
+/* ---------- modules ---------- */
+#workspaces,
+#clock,
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#battery,
+#disk {
+    padding: 4px 8px;
+}
+
+/* ---------- workspaces ---------- */
+#workspaces button {
+    padding: 0 6px;
+    color: #666666;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#workspaces button.urgent {
+    text-decoration: underline;
+}
+
+/* ---------- states ---------- */
+#pulseaudio.muted,
+#network.disconnected {
+    color: #666666;
+}
+
