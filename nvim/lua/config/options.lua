@@ -1,4 +1,6 @@
 vim.opt.guicursor = ""
+vim.opt.winborder = "rounded"
+vim.opt.pumborder = "rounded"
 
 vim.opt.number = true
 vim.opt.relativenumber = true
@@ -20,7 +22,7 @@ vim.opt.undofile = true
 
 vim.opt.autocomplete = true
 vim.opt.complete = { "o", ".", "w", "b", "u" }
-vim.opt.completeopt = { "menu", "menuone", "noselect", "fuzzy" }
+vim.opt.completeopt = { "menu", "menuone", "noselect", "popup" }
 
 vim.opt.foldmethod = 'expr'
 vim.opt.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
