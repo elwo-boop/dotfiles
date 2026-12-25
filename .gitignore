@@ -7,3 +7,6 @@
 !kitty/
 !bat/
 !waybar/
+
+nvim/.luarc.json
+hypr/.luarc.json
