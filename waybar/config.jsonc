@@ -10,13 +10,13 @@
         "network",
         "cpu",
         "memory",
-        "disk"
-        // "battery"
+        "disk",
+        "battery"
     ],
 
     "hyprland/workspaces": {
         "format": "{name}",
-        "tooltip": false,
+        "tooltip": false
     },
 
     "clock": {

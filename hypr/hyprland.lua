@@ -82,6 +82,14 @@ hl.config({
         follow_mouse = 1,
 
         sensitivity = 0, -- -1.0 - 1.0
+
+        touchpad = {
+            tap_to_click = false
+        },
+
+        touchdevice = {
+            enabled = false
+        },
     },
 })
 

@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "darkbox.nvim": {
+      "rev": "98aaef0cdcb1db28bd3e13c8f8f92609e54b5fe1",
+      "src": "https://github.com/timmypidashev/darkbox.nvim"
+    }
+  }
+}
